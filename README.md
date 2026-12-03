@@ -9,22 +9,34 @@
 
 it runs on a Mac with macOS 11 or newer, Apple silicon or Intel.
 
-1. go to [the latest release](https://github.com/Littlemowmow/lumie-buddy/releases/latest)
-   and download **lumie-buddy-x.y.z.dmg** (the version number changes).
-2. open the downloaded file and drag **lumie buddy** into your **Applications** folder.
-3. open **Applications** and double click **lumie buddy**.
+1. **have an older lumie buddy?** quit it first (click its icon in the menu bar, then quit)
+   and drag it from **Applications** to the Trash. older versions can't update themselves.
+2. go to [the latest release](https://github.com/Littlemowmow/lumie-buddy/releases/latest)
+   and download **lumie-x.y.dmg** (the number changes).
+3. open the downloaded file and drag **lumie buddy** into your **Applications** folder. if
+   your Mac asks, choose **Replace**, not Keep Both.
+4. open **Applications** and double click **lumie buddy**.
 
 ### the first time you open it
 
-lumie buddy isn't signed by Apple yet, so your Mac stops it the first time with a
-message like *"lumie buddy" can't be opened* or *Apple could not verify*. this happens once.
+lumie buddy isn't signed by Apple yet, so the first time you open it your Mac says
+*Apple could not verify "lumie buddy" is free of malware*. that's expected, and it only
+happens once.
 
-1. press **Done** (or **OK**) on that message.
-2. open **System Settings**, then **Privacy & Security**.
-3. scroll down to the line about lumie buddy and press **Open Anyway**.
+1. press **Done**. don't press Move to Trash.
+2. right away, open **System Settings**, then **Privacy & Security**.
+3. scroll **all the way down**, past the lists of apps, to the part called **Security**.
+   you'll see *"lumie buddy" was blocked to protect your Mac*. press **Open Anyway**.
 4. type your Mac password if it asks, then press **Open Anyway** again.
 
 from then on it opens normally.
+
+**don't see Open Anyway?** it only shows up for about an hour after your Mac blocks the
+app. double click lumie buddy in Applications again, press Done, then go straight back to
+Privacy & Security. still not there? open the **Terminal** app, paste this line, press
+return, then open lumie buddy again:
+
+    xattr -dr com.apple.quarantine "/Applications/lumie buddy.app"
 
 ## set it up
 
