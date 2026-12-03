@@ -60,7 +60,7 @@ closes the apps and sites that pull you away.
 - **break the work into steps.** split a session into small steps and guess how long each
   takes. lumie learns whether your guesses are close, so planning gets easier.
 - **closes what distracts you.** while a session runs, lumie quietly closes the apps and
-  (with the free Chrome add-on) the websites that pull you away, and only while you study.
+  websites that pull you away, and only while you study.
 - **gentle breaks.** after each study block, lumie nudges you to stand up and get water,
   then starts the next block on its own.
 - **study parties.** start a room and study alongside friends at the same time. it's
