@@ -42,10 +42,7 @@ return, then open lumie buddy again:
 
 1. move your mouse to the notch at the top of your screen. a panel drops down.
 2. sign in with your lumie account, or make one there.
-3. to have lumie close distracting websites, install the lumie Chrome add-on from
-   [lumielearn.com/addon](https://lumielearn.com/addon). without the add-on, lumie still
-   runs your study sessions, but sites stay open.
-4. if your Mac asks to let lumie buddy control your browser or other apps, press **Allow**.
+3. if your Mac asks to let lumie buddy control your browser or other apps, press **Allow**.
    that is how it closes distracting apps and sites while you study, and only while you study.
 
 ## what is lumie buddy
