@@ -5,15 +5,9 @@
 > two minutes, and be as harsh as you want. do it at the end of each day you use
 > lumie, the honest stuff is what makes it better.
 
-lumie buddy is a small study companion that lives in your MacBook's notch. start a study
-session, break it into steps, and a pixel elephant keeps you company. while you study, it
-closes the apps and sites that pull you away.
+## install
 
 it runs on a Mac with macOS 11 or newer, Apple silicon or Intel.
-
-![the lumie buddy welcome panel, dropped down from the notch](screens/welcome.png)
-
-## install
 
 1. go to [the latest release](https://github.com/Littlemowmow/lumie-buddy/releases/latest)
    and download **lumie-buddy-x.y.z.dmg** (the version number changes).
@@ -41,6 +35,14 @@ from then on it opens normally.
    runs your study sessions, but sites stay open.
 4. if your Mac asks to let lumie buddy control your browser or other apps, press **Allow**.
    that is how it closes distracting apps and sites while you study, and only while you study.
+
+## what is lumie buddy
+
+lumie buddy is a small study companion that lives in your MacBook's notch. start a study
+session, break it into steps, and a pixel elephant keeps you company. while you study, it
+closes the apps and sites that pull you away.
+
+![the lumie buddy welcome panel, dropped down from the notch](screens/welcome.png)
 
 ## what it does
 
