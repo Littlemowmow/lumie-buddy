@@ -103,9 +103,17 @@ from then on it opens normally.
 
 ## updates
 
-lumie buddy checks for a new version once a day and updates itself. it never restarts in the
-middle of a study session: it waits until you are between sessions. you never need to come
-back here to update.
+lumie buddy keeps itself up to date. you never download it again.
+
+- once a day it quietly checks for a new version and installs it in the background.
+- it never interrupts you. if you're in a study session, a study party, or looking at how a
+  session went, it waits until you're between sessions, then updates.
+- your account, your settings, and your study history all stay exactly as they were. it only
+  swaps the app itself.
+- nothing to click, nothing to re-install. no dragging to Applications again, no signing in
+  again, and no "open anyway" a second time.
+- the only sign anything changed is the version number ticking up in **me**, **settings**,
+  **account**.
 
 ## remove it
 
