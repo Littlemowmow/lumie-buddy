@@ -1,5 +1,10 @@
 # lumie buddy
 
+> ### 📝 testers: [fill out the daily feedback form](https://forms.gle/uGwsyh7bCTzartZG7)
+>
+> two minutes, and be as harsh as you want. do it at the end of each day you use
+> lumie, the honest stuff is what makes it better.
+
 lumie buddy is a small study companion that lives in your MacBook's notch. start a study
 session, break it into steps, and a pixel elephant keeps you company. while you study, it
 closes the apps and sites that pull you away.
@@ -108,5 +113,6 @@ quit lumie buddy from its menu bar icon, then drag it from **Applications** to t
 
 ## tell us what you think
 
-you're one of our first testers. bugs, ideas, things that felt off, we want all of it. reply
-to whoever invited you to lumie, and we'll send a short feedback form you can use any time.
+you're one of our first testers, so the daily feedback form is the most useful thing you can
+do: [fill it out here](https://forms.gle/uGwsyh7bCTzartZG7). bugs, ideas, things that felt
+off, we want all of it, and the more honest the better. two minutes, as often as you like.
