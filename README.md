@@ -13,6 +13,35 @@ it runs on a Mac with macOS 11 or newer, Apple silicon or Intel.
 
 ![the lumie buddy welcome panel, dropped down from the notch](screens/welcome.png)
 
+## install
+
+1. go to [the latest release](https://github.com/Littlemowmow/lumie-buddy/releases/latest)
+   and download **lumie-buddy-x.y.z.dmg** (the version number changes).
+2. open the downloaded file and drag **lumie buddy** into your **Applications** folder.
+3. open **Applications** and double click **lumie buddy**.
+
+### the first time you open it
+
+lumie buddy isn't signed by Apple yet, so your Mac stops it the first time with a
+message like *"lumie buddy" can't be opened* or *Apple could not verify*. this happens once.
+
+1. press **Done** (or **OK**) on that message.
+2. open **System Settings**, then **Privacy & Security**.
+3. scroll down to the line about lumie buddy and press **Open Anyway**.
+4. type your Mac password if it asks, then press **Open Anyway** again.
+
+from then on it opens normally.
+
+## set it up
+
+1. move your mouse to the notch at the top of your screen. a panel drops down.
+2. sign in with your lumie account, or make one there.
+3. to have lumie close distracting websites, install the lumie Chrome add-on from
+   [lumielearn.com/addon](https://lumielearn.com/addon). without the add-on, lumie still
+   runs your study sessions, but sites stay open.
+4. if your Mac asks to let lumie buddy control your browser or other apps, press **Allow**.
+   that is how it closes distracting apps and sites while you study, and only while you study.
+
 ## what it does
 
 - **study sessions with a timer.** pick what you're working on and a study-and-break
@@ -71,35 +100,6 @@ see how your whole campus is doing this week.
 a calm look at your week and your progress. no streaks to break.
 
 ![your week, a grid of study time](screens/your-week.png)
-
-## install
-
-1. go to [the latest release](https://github.com/Littlemowmow/lumie-buddy/releases/latest)
-   and download **lumie-buddy-x.y.z.dmg** (the version number changes).
-2. open the downloaded file and drag **lumie buddy** into your **Applications** folder.
-3. open **Applications** and double click **lumie buddy**.
-
-### the first time you open it
-
-lumie buddy isn't signed by Apple yet, so your Mac stops it the first time with a
-message like *"lumie buddy" can't be opened* or *Apple could not verify*. this happens once.
-
-1. press **Done** (or **OK**) on that message.
-2. open **System Settings**, then **Privacy & Security**.
-3. scroll down to the line about lumie buddy and press **Open Anyway**.
-4. type your Mac password if it asks, then press **Open Anyway** again.
-
-from then on it opens normally.
-
-## set it up
-
-1. move your mouse to the notch at the top of your screen. a panel drops down.
-2. sign in with your lumie account, or make one there.
-3. to have lumie close distracting websites, install the lumie Chrome add-on from
-   [lumielearn.com/addon](https://lumielearn.com/addon). without the add-on, lumie still
-   runs your study sessions, but sites stay open.
-4. if your Mac asks to let lumie buddy control your browser or other apps, press **Allow**.
-   that is how it closes distracting apps and sites while you study, and only while you study.
 
 ## updates
 
