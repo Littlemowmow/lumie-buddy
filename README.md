@@ -32,6 +32,8 @@ never moved. two ways to fix it:
 - **older than 2.0.8:** quit lumie buddy (click its icon in the menu bar, then quit), then
   follow the four steps above once. after that it keeps itself up to date.
 
+![lumie saying it needs to move to applications, with a button that does it](screens/move-to-applications.png)
+
 not sure which version you have? open **me**, **settings**, **account**. if there's no
 version there, it's older than 2.0.8.
 
@@ -89,14 +91,28 @@ you go.
 
 ![a study session running, with steps and a countdown](screens/session-running.png)
 
-**4. take a break.** lumie tells you when, and starts studying again on its own.
+plans shift. **change session** sets a new study time, break and total without starting
+over.
+
+![changing the study time, break and total while a session runs](screens/change-session.png)
+
+**edit steps** lets you rename a step or move it up and down.
+
+![renaming and reordering steps](screens/edit-steps.png)
+
+**4. take a break.** lumie tells you when, and starts studying again on its own. you can
+pause the break or skip it.
 
 ![the break screen](screens/break.png)
 
 **5. see how it went.** at the end, lumie shows how long each step really took and asks
-how the session felt. only you see this.
+how the session went. only you see this.
 
 ![the end-of-session summary](screens/session-done.png)
+
+forgot to check anything off? lumie asks before it saves, so the time still counts.
+
+![lumie asking what you finished at the end of a session](screens/what-did-you-finish.png)
 
 ### study with friends
 
@@ -123,6 +139,9 @@ lumie buddy keeps itself up to date. you never download it again.
   wakes up.
 - want it now? open **me**, **settings**, **account** and press **check for updates**. your
   version is shown right there.
+
+  ![the account settings, with the version and a check for updates button](screens/updates.png)
+
 - it has to be in your **Applications** folder to update. if it isn't, lumie says so and
   gives you a **move to applications** button.
 - it never interrupts you. if you're in a study session, a study party, or looking at how a
