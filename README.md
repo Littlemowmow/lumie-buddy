@@ -9,38 +9,35 @@
 
 it runs on a Mac with macOS 11 or newer, Apple silicon or Intel.
 
-1. **have an older lumie buddy?** quit it first (click its icon in the menu bar, then quit)
-   and drag it from **Applications** to the Trash. older versions can't update themselves.
-2. go to [the latest release](https://github.com/Littlemowmow/lumie-buddy/releases/latest)
-   and download **lumie-x.y.dmg** (the number changes).
-3. open the downloaded file and drag **lumie buddy** into your **Applications** folder. if
+1. go to [the latest release](https://github.com/Littlemowmow/lumie-buddy/releases/latest)
+   and download **lumie-x.y.z.dmg** (the number changes).
+2. open the downloaded file and drag **lumie buddy** into your **Applications** folder. if
    your Mac asks, choose **Replace**, not Keep Both.
-4. open **Applications** and double click **lumie buddy**.
+3. open **Applications** and double click **lumie buddy**. open it from there, not from the
+   downloaded file. this is the step that matters: lumie buddy can only update itself when
+   it lives in Applications.
+4. the first time, your Mac says lumie buddy was downloaded from the internet and asks if
+   you're sure. press **Open**. it only asks once.
 
-### the first time you open it
+lumie buddy is signed and checked by Apple, so there is no "open anyway" step any more.
 
-lumie buddy isn't signed by Apple yet, so the first time you open it your Mac says
-*Apple could not verify "lumie buddy" is free of malware*. that's expected, and it only
-happens once.
+### already have lumie buddy?
 
-1. press **Done**. don't press Move to Trash.
-2. right away, open **System Settings**, then **Privacy & Security**.
-3. scroll **all the way down**, past the lists of apps, to the part called **Security**.
-   you'll see *"lumie buddy" was blocked to protect your Mac*. press **Open Anyway**.
-4. type your Mac password if it asks, then press **Open Anyway** again.
+if it's in your Applications folder, do nothing. it updates itself.
 
-from then on it opens normally.
+if yours is stuck on an old version, it was probably opened straight from the download and
+never moved. two ways to fix it:
 
-**don't see Open Anyway?** it only shows up for about an hour after your Mac blocks the
-app. double click lumie buddy in Applications again, press Done, then go straight back to
-Privacy & Security. still not there? open the **Terminal** app, paste this line, press
-return, then open lumie buddy again:
+- **2.0.8 or newer:** lumie tells you, with a **move to applications** button. press it once.
+- **older than 2.0.8:** quit lumie buddy (click its icon in the menu bar, then quit), then
+  follow the four steps above once. after that it keeps itself up to date.
 
-    xattr -dr com.apple.quarantine "/Applications/lumie buddy.app"
+not sure which version you have? open **me**, **settings**, **account**. if there's no
+version there, it's older than 2.0.8.
 
 ## set it up
 
-1. move your mouse to the notch at the top of your screen. a panel drops down.
+1. click the notch at the top of your screen. a panel drops down.
 2. sign in with your lumie account, or make one there.
 3. if your Mac asks to let lumie buddy control your browser or other apps, press **Allow**.
    that is how it closes distracting apps and sites while you study, and only while you study.
@@ -61,8 +58,13 @@ closes the apps and sites that pull you away.
   takes. lumie learns whether your guesses are close, so planning gets easier.
 - **closes what distracts you.** while a session runs, lumie quietly closes the apps and
   websites that pull you away, and only while you study.
-- **gentle breaks.** after each study block, lumie nudges you to stand up and get water,
-  then starts the next block on its own.
+- **change it as you go.** plans shift. while a session runs you can set a new study time,
+  break and total, rename a step, or put your steps in a new order. the time you've already
+  studied stays.
+- **gentle breaks.** after each study time, lumie nudges you to stand up and get water,
+  then starts the next one on its own. need longer? pause the break.
+- **a forgotten check-off isn't lost.** if a session ends with nothing checked off, lumie
+  asks **what did you finish?** before it saves, so the time still lands in your week.
 - **study parties.** start a room and study alongside friends at the same time. it's
   body doubling, not a leaderboard race: you just see who else is heads-down right now.
 - **a campus board.** see how many hours your school has studied this week, and where you
@@ -74,7 +76,7 @@ no streaks, no shame, nothing red. a missed day is just a missed day.
 
 ## a quick look
 
-**1. make an account.** move your mouse to the notch and a panel drops down.
+**1. make an account.** click the notch and a panel drops down.
 
 ![making a lumie account from the notch](screens/welcome.png)
 
@@ -116,13 +118,18 @@ a calm look at your week and your progress. no streaks to break.
 
 lumie buddy keeps itself up to date. you never download it again.
 
-- once a day it quietly checks for a new version and installs it in the background.
+- it quietly checks for a new version a minute after you open it and every morning at 8am,
+  then installs it in the background. if your Mac is asleep at 8, it checks as soon as it
+  wakes up.
+- want it now? open **me**, **settings**, **account** and press **check for updates**. your
+  version is shown right there.
+- it has to be in your **Applications** folder to update. if it isn't, lumie says so and
+  gives you a **move to applications** button.
 - it never interrupts you. if you're in a study session, a study party, or looking at how a
   session went, it waits until you're between sessions, then updates.
 - your account, your settings, and your study history all stay exactly as they were. it only
   swaps the app itself.
-- nothing to click, nothing to re-install. no dragging to Applications again, no signing in
-  again, and no "open anyway" a second time.
+- nothing to re-install. no dragging to Applications again and no signing in again.
 - the only sign anything changed is the version number ticking up in **me**, **settings**,
   **account**.
 
