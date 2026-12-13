@@ -21,6 +21,23 @@ it runs on a Mac with macOS 11 or newer, Apple silicon or Intel.
 
 lumie buddy is signed and checked by Apple, so there is no "open anyway" step any more.
 
+### on windows
+
+it runs on Windows 10 or 11.
+
+1. go to [the latest release](https://github.com/Littlemowmow/lumie-buddy/releases/latest)
+   and download **lumie-x.y.z-setup.exe** (the number changes).
+2. your browser may say the file isn't commonly downloaded. in Edge, point at the download,
+   press **...**, then **Keep**, then the arrow next to **Delete** and **Keep anyway**. in
+   Chrome, press **Keep**.
+3. open the downloaded file. if Windows says **Windows protected your PC**, press **More
+   info**, then **Run anyway**. it only asks once.
+4. press **Next** until it's done. no admin password needed. lumie starts by itself and sits
+   in your taskbar, next to the clock.
+
+it updates itself after that. to move it to the top corner or a thin line at the top of
+your screen, open **me**, **settings**, **where lumie sits**.
+
 ### already have lumie buddy?
 
 if it's in your Applications folder, do nothing. it updates itself.
@@ -39,7 +56,8 @@ version there, it's older than 2.0.8.
 
 ## set it up
 
-1. click the notch at the top of your screen. a panel drops down.
+1. click the notch at the top of your screen (on Windows, lumie in your taskbar, by the
+   clock). a panel opens.
 2. sign in with your lumie account, or make one there.
 3. if your Mac asks to let lumie buddy control your browser or other apps, press **Allow**.
    that is how it closes distracting apps and sites while you study, and only while you study.
@@ -155,6 +173,9 @@ lumie buddy keeps itself up to date. you never download it again.
 ## remove it
 
 quit lumie buddy from its menu bar icon, then drag it from **Applications** to the Trash.
+
+on Windows, open **Settings**, **Apps**, **Installed apps**, find **lumie buddy** and press
+**Uninstall**.
 
 ## tell us what you think
 
