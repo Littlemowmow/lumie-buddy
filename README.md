@@ -7,10 +7,20 @@
 
 ## install
 
-it runs on a Mac with macOS 11 or newer, Apple silicon or Intel.
+lumie buddy runs on Mac and on Windows. pick yours: four steps either way.
+
+| you have | download | jump to |
+|---|---|---|
+| a Mac (macOS 11 or newer, Apple silicon or Intel) | **lumie-x.y.z.dmg** | [on a Mac](#on-a-mac) |
+| a Windows PC (Windows 10 or 11) | **lumie-x.y.z-setup.exe** | [on Windows](#on-windows) |
+
+both files are on [the latest release](https://github.com/Littlemowmow/lumie-buddy/releases/latest).
+the number in the name changes with each version.
+
+### on a Mac
 
 1. go to [the latest release](https://github.com/Littlemowmow/lumie-buddy/releases/latest)
-   and download **lumie-x.y.z.dmg** (the number changes).
+   and download **lumie-x.y.z.dmg**.
 2. open the downloaded file and drag **lumie buddy** into your **Applications** folder. if
    your Mac asks, choose **Replace**, not Keep Both.
 3. open **Applications** and double click **lumie buddy**. open it from there, not from the
@@ -21,33 +31,33 @@ it runs on a Mac with macOS 11 or newer, Apple silicon or Intel.
 
 lumie buddy is signed and checked by Apple, so there is no "open anyway" step any more.
 
-### on windows
-
-it runs on Windows 10 or 11.
+### on Windows
 
 1. go to [the latest release](https://github.com/Littlemowmow/lumie-buddy/releases/latest)
-   and download **lumie-x.y.z-setup.exe** (the number changes).
-2. your browser may say the file isn't commonly downloaded. in Edge, point at the download,
-   press **...**, then **Keep**, then the arrow next to **Delete** and **Keep anyway**. in
-   Chrome, press **Keep**.
-3. open the downloaded file. if Windows says **Windows protected your PC**, press **More
-   info**, then **Run anyway**. it only asks once.
-4. press **Next** until it's done. no admin password needed. lumie starts by itself and sits
-   in your taskbar, next to the clock.
+   and download **lumie-x.y.z-setup.exe**.
+2. open the downloaded file and press **Next** until it's done. no admin password needed.
+3. lumie starts by itself and sits in your taskbar, next to the clock. click it to open.
+4. the first time, Windows may ask if you're sure. that's normal for a new app, and it only
+   asks once. here is what to press:
+   - **your browser says the file isn't commonly downloaded.** in Chrome, press **Keep**. in
+     Edge, point at the download, press **...**, then **Keep**, then **Keep anyway**.
+   - **Windows says "Windows protected your PC".** press **More info**, then **Run anyway**.
 
 it updates itself after that. to move it to the top corner or a thin line at the top of
 your screen, open **me**, **settings**, **where lumie sits**.
 
 ### already have lumie buddy?
 
-if it's in your Applications folder, do nothing. it updates itself.
+**on Windows:** do nothing. it updates itself.
+
+**on a Mac:** if it's in your Applications folder, do nothing. it updates itself.
 
 if yours is stuck on an old version, it was probably opened straight from the download and
 never moved. two ways to fix it:
 
 - **2.0.8 or newer:** lumie tells you, with a **move to applications** button. press it once.
 - **older than 2.0.8:** quit lumie buddy (click its icon in the menu bar, then quit), then
-  follow the four steps above once. after that it keeps itself up to date.
+  follow the four Mac steps above once. after that it keeps itself up to date.
 
 ![lumie saying it needs to move to applications, with a button that does it](screens/move-to-applications.png)
 
@@ -56,15 +66,17 @@ version there, it's older than 2.0.8.
 
 ## set it up
 
-1. click the notch at the top of your screen (on Windows, lumie in your taskbar, by the
-   clock). a panel opens.
+1. open lumie. on a Mac, click the notch at the top of your screen. on Windows, click lumie
+   in your taskbar, by the clock. a panel opens.
 2. sign in with your lumie account, or make one there.
-3. if your Mac asks to let lumie buddy control your browser or other apps, press **Allow**.
-   that is how it closes distracting apps and sites while you study, and only while you study.
+3. on a Mac, if it asks to let lumie buddy control your browser or other apps, press
+   **Allow**. that is how it closes distracting apps and sites while you study, and only
+   while you study. Windows doesn't ask.
 
 ## what is lumie buddy
 
-lumie buddy is a small study companion that lives in your MacBook's notch. start a study
+lumie buddy is a small study companion that lives at the top of your screen: in the notch
+on a MacBook, by the clock on Windows. start a study
 session, break it into steps, and a pixel elephant keeps you company. while you study, it
 closes the apps and sites that pull you away.
 
@@ -73,7 +85,7 @@ closes the apps and sites that pull you away.
 ## what it does
 
 - **study sessions with a timer.** pick what you're working on and a study-and-break
-  rhythm. the countdown lives right in your notch, so you always know how long is left.
+  rhythm. the countdown stays on screen, so you always know how long is left.
 - **break the work into steps.** split a session into small steps and guess how long each
   takes. lumie learns whether your guesses are close, so planning gets easier.
 - **closes what distracts you.** while a session runs, lumie quietly closes the apps and
@@ -89,14 +101,19 @@ closes the apps and sites that pull you away.
   body doubling, not a leaderboard race: you just see who else is heads-down right now.
 - **a campus board.** see how many hours your school has studied this week, and where you
   land. only your friends ever see your name.
+- **dress your elephant.** every hour you study opens something new for it to wear, from a
+  propeller hat to a crown. pick its color and outfit in **me**, **avatar**. friends see it
+  on your picture.
 - **your week, your patterns.** a simple grid of when you studied, how your time guesses
   are trending, and progress toward small rewards.
 
-no streaks, no shame, nothing red. a missed day is just a missed day.
+no streaks, no shame, no red warnings. a missed day is just a missed day.
 
 ## a quick look
 
-**1. make an account.** click the notch and a panel drops down.
+the pictures below are from a Mac. on Windows it looks the same, opened from the taskbar.
+
+**1. make an account.** open lumie and a panel drops down.
 
 ![making a lumie account from the notch](screens/welcome.png)
 
@@ -104,7 +121,7 @@ no streaks, no shame, nothing red. a missed day is just a missed day.
 
 ![the new study session screen](screens/start-session.png)
 
-**3. while you study.** the timer and your steps stay in the notch. check off steps as
+**3. while you study.** the timer and your steps stay on screen. check off steps as
 you go.
 
 ![a study session running, with steps and a countdown](screens/session-running.png)
@@ -148,34 +165,41 @@ a calm look at your week and your progress. no streaks to break.
 
 ![your week, a grid of study time](screens/your-week.png)
 
+### your elephant's wardrobe
+
+the more you study, the more it has to wear. tap something and it goes on right away.
+
+![the avatar part: the elephant in its wardrobe room, with hats and a scarf to pick](screens/avatar.png)
+
 ## updates
 
-lumie buddy keeps itself up to date. you never download it again.
+lumie buddy keeps itself up to date, on Mac and on Windows. you never download it again.
 
 - it quietly checks for a new version a minute after you open it and every morning at 8am,
-  then installs it in the background. if your Mac is asleep at 8, it checks as soon as it
-  wakes up.
+  then installs it in the background. if your computer is asleep at 8, it checks as soon as
+  it wakes up.
 - want it now? open **me**, **settings**, **account** and press **check for updates**. your
   version is shown right there.
 
   ![the account settings, with the version and a check for updates button](screens/updates.png)
 
-- it has to be in your **Applications** folder to update. if it isn't, lumie says so and
-  gives you a **move to applications** button.
+- on a Mac it has to be in your **Applications** folder to update. if it isn't, lumie says
+  so and gives you a **move to applications** button. on Windows there is nothing to do.
 - it never interrupts you. if you're in a study session, a study party, or looking at how a
   session went, it waits until you're between sessions, then updates.
 - your account, your settings, and your study history all stay exactly as they were. it only
   swaps the app itself.
-- nothing to re-install. no dragging to Applications again and no signing in again.
+- nothing to re-install, and no signing in again.
 - the only sign anything changed is the version number ticking up in **me**, **settings**,
   **account**.
 
 ## remove it
 
-quit lumie buddy from its menu bar icon, then drag it from **Applications** to the Trash.
+**on a Mac:** quit lumie buddy from its menu bar icon, then drag it from **Applications** to
+the Trash.
 
-on Windows, open **Settings**, **Apps**, **Installed apps**, find **lumie buddy** and press
-**Uninstall**.
+**on Windows:** open **Settings**, **Apps**, **Installed apps**, find **lumie buddy** and
+press **Uninstall**.
 
 ## tell us what you think
 
