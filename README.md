@@ -68,7 +68,9 @@ version there, it's older than 2.0.8.
 
 1. open lumie. on a Mac, click the notch at the top of your screen. on Windows, click lumie
    in your taskbar, by the clock. a panel opens.
-2. sign in with your lumie account, or make one there.
+2. sign in with your lumie account, or make one there. new accounts are for UofM Ann Arbor
+   students: use your umich.edu email and a friend's code. if a friend sent you an invite link,
+   open it again after installing and the code fills in by itself.
 3. on a Mac, if it asks to let lumie buddy control your browser or other apps, press
    **Allow**. that is how it closes distracting apps and sites while you study, and only
    while you study. Windows doesn't ask.
@@ -99,6 +101,11 @@ closes the apps and sites that pull you away.
   asks **what did you finish?** before it saves, so the time still lands in your week.
 - **study parties.** start a room and study alongside friends at the same time. it's
   body doubling, not a leaderboard race: you just see who else is heads-down right now.
+- **invite your friends.** everyone has 10 referrals for UofM students. open **friends**,
+  **add a friend**, and press **copy invite**. get all 10 to join and you become an ambassador,
+  with a star next to your name.
+- **profiles.** click a name to see their hours and badges. classmates you haven't added stay
+  anonymous.
 - **a campus board.** see how many hours your school has studied this week, and where you
   land. only your friends ever see your name.
 - **dress your elephant.** every hour you study opens something new for it to wear, from a

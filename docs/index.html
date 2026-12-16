@@ -1,0 +1,80 @@
+<!doctype html>
+<!-- The page an invite link opens. Nothing is loaded from anywhere but the newest version's
+     file list on GitHub. The friend's code is after the # and never leaves the browser. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>you're invited to lumie</title>
+<meta name="description" content="an elephant that lives on your laptop and studies with you.">
+<meta name="referrer" content="no-referrer">
+<style>
+  :root { --bg: #000; --ink: #f5ecda; --soft: #c5ccc6; --line: #3a4540; --box: #1e2622; --green: #2f6f4f; --deep: #163a29; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--bg); color: var(--ink); font: 17px/1.5 "Lexend Deca", -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  main { width: min(460px, 100%); padding: 32px 24px; }
+  img { display: block; height: auto; margin-bottom: 16px; image-rendering: pixelated; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; text-wrap: balance; }
+  p { margin: 0; color: var(--soft); }
+  ol { list-style: none; margin: 28px 0 0; padding: 0; display: grid; gap: 24px; }
+  h2 { font-size: 17px; margin: 0 0 10px; }
+  .btn { display: block; width: 100%; padding: 14px 18px; border: 0; background: var(--green); color: var(--ink); box-shadow: 4px 4px 0 var(--deep); font: inherit; font-weight: 600; text-align: center; text-decoration: none; cursor: pointer; }
+  .btn:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--deep); }
+  .btn:focus-visible, a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+  .code { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 28px; padding: 12px 16px; background: var(--box); border: 1px solid var(--line); }
+  .code b { font-size: 20px; letter-spacing: 2px; }
+  .small { font-size: 15px; margin-top: 10px; }
+  a { color: inherit; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <img src="elephant.png" alt="" width="120">
+  <h1>you're invited to lumie!</h1>
+  <p>an elephant that lives on your laptop and studies with you. for uofm ann arbor students.</p>
+  <div class="code" id="code-box" hidden><span>your friend's code</span><b id="code"></b></div>
+  <p class="small" id="phone" hidden>lumie runs on a laptop. open this link on your Mac or Windows laptop to keep going.</p>
+  <ol id="steps">
+    <li>
+      <h2>1. get lumie</h2>
+      <a class="btn" id="get" href="https://github.com/Littlemowmow/lumie-buddy/releases/latest">download lumie</a>
+      <p class="small"><a href="https://github.com/Littlemowmow/lumie-buddy#install">how to install it</a></p>
+    </li>
+    <li id="fill" hidden>
+      <h2>2. once it's installed, come back here</h2>
+      <a class="btn" id="open">open lumie with the code</a>
+      <p class="small">the code fills in by itself. sign up with your umich.edu email. already have lumie? this adds your friend.</p>
+    </li>
+  </ol>
+</main>
+<script>
+  const $ = (id) => document.getElementById(id);
+  const code = (location.hash.slice(1).match(/^[a-z0-9]{4,16}$/i) || [""])[0].toUpperCase();
+  const agent = navigator.userAgent;
+  const phone = /iphone|ipad|android/i.test(agent) || (/macintosh/i.test(agent) && navigator.maxTouchPoints > 1);
+  const windows = /windows/i.test(agent);
+  if (code) {
+    $("code").textContent = code;
+    $("code-box").hidden = $("fill").hidden = false;
+    $("open").href = `lumie://invite/${code}`;
+  }
+  $("phone").hidden = !phone;
+  $("steps").hidden = phone;
+  if (!phone) {
+    $("get").textContent = windows ? "download for Windows" : "download for Mac";
+    // Straight to the right file. If GitHub does not answer, the button still goes to the
+    // newest version's page.
+    fetch("https://api.github.com/repos/Littlemowmow/lumie-buddy/releases/latest")
+      .then((r) => r.json())
+      .then((r) => {
+        const file = (r.assets || []).find((a) => (windows ? /-setup\.exe$/ : /\.dmg$/).test(a.name));
+        const url = file && file.browser_download_url;
+        if (url && url.startsWith("https://github.com/Littlemowmow/lumie-buddy/")) $("get").href = url;
+      })
+      .catch(() => {});
+  }
+  addEventListener("hashchange", () => location.reload());
+</script>
+</body>
+</html>
